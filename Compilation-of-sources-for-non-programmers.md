@@ -1,0 +1,1 @@
+Here is a list of what to read/watch to develop programming skills:
