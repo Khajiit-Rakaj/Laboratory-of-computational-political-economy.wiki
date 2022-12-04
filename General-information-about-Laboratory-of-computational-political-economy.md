@@ -1,0 +1,2 @@
+Welcome to the Laboratory-of-computational-political-economy.
+This is a project, which is created for developing instrument(s) for collecting and visualizing information about the economical, political, military and scientific state of the world around us.
