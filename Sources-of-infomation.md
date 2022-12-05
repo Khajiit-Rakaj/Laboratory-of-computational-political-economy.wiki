@@ -1,1 +1,0 @@
-Here is a list of potential sources of information, which will be used by our programm
